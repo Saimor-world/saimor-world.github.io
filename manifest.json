@@ -1,0 +1,59 @@
+{
+  "name": "Saimôr OS",
+  "short_name": "Saimôr",
+  "description": "Dateien, Termine, Aufgaben und KI im selben Arbeitsraum.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#081410",
+  "theme_color": "#10B981",
+  "dir": "ltr",
+  "lang": "de",
+  "categories": [
+    "business",
+    "productivity",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/brand/saimor-sigil-restored-v1.webp",
+      "sizes": "1024x1024",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "MÔRA Dashboard",
+      "short_name": "MÔRA",
+      "description": "Zum MÔRA Dashboard",
+      "url": "/mora",
+      "icons": [
+        {
+          "src": "/brand/saimor-sigil-restored-v1.webp",
+          "sizes": "1024x1024",
+          "type": "image/webp",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Kontakt",
+      "short_name": "Kontakt",
+      "description": "Kontakt aufnehmen",
+      "url": "/de#kontakt",
+      "icons": [
+        {
+          "src": "/brand/saimor-sigil-restored-v1.webp",
+          "sizes": "1024x1024",
+          "type": "image/webp",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "screenshots": [],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
